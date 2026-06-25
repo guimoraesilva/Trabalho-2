@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/id_item0"
+        android:icon="@drawable/home_24px"
+        android:title="Início" />
+    <item
+        android:id="@+id/id_item1"
+        android:icon="@drawable/format_list_bulleted_add_24px"
+        android:title="Novo Chamado" />
+    <item
+        android:id="@+id/id_item2"
+        android:icon="@drawable/format_list_bulleted_24px"
+        android:title="Listagem de Chamados" />
+    <item
+        android:id="@+id/id_item3"
+        android:icon="@drawable/bid_landscape_24px"
+        android:title="Estatísticas" />
+    <item
+        android:id="@+id/id_item4"
+        android:icon="@drawable/chat_info_24px"
+        android:title="Sobre" />
+</menu>

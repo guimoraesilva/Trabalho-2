@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Trabalho 2</string>
+    <string name="string01">Início</string>
+    <string name="open">Abrir menu lateral</string>
+    <string name="close">Fechar menu lateral</string>
+</resources>

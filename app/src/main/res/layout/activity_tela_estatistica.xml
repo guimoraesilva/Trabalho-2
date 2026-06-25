@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mainE"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".TelaEstatistica">
+    <LinearLayout
+        android:id="@+id/leiauteEstatistica"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/colorPrimary"
+            android:minHeight="?attr/actionBarSize"
+            android:theme="?attr/actionBarTheme"
+            app:subtitle=""
+            app:subtitleTextColor="#E7D6D6"
+            app:title="Estatísticas de Uso"
+            app:titleTextColor="#F0ECEC" />
+        <TextView
+            android:id="@+id/txtTotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total: 0"
+            android:textSize="18sp"
+            android:padding="16dp"/>
+        <TextView
+            android:id="@+id/txtAbertos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Abertos: 0"
+            android:textSize="18sp"
+            android:padding="16dp"/>
+
+        <TextView
+            android:id="@+id/txtEmAndamento"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Em andamento: 0"
+            android:textSize="18sp"
+            android:padding="16dp"/>
+
+        <TextView
+            android:id="@+id/txtConcluidos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Concluídos: 0"
+            android:textSize="18sp"
+            android:padding="16dp"/>
+    </LinearLayout>
+
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav4"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        app:headerLayout="@layout/layout_cabecalho"
+        app:menu="@menu/menu_drawer" />
+
+</androidx.drawerlayout.widget.DrawerLayout>

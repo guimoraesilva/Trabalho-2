@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Sobre">
+    <LinearLayout
+        android:id="@+id/leiauteSobre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/colorPrimary"
+            android:minHeight="?attr/actionBarSize"
+            android:theme="?attr/actionBarTheme"
+            app:subtitle=""
+            app:subtitleTextColor="#E7D6D6"
+            app:title="Sobre o aplicativo"
+            app:titleTextColor="#F0ECEC" />
+
+        <TextView
+            android:id="@+id/txtTitulodoAplicativo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="Trabalho 2" />
+        <TextView
+            android:id="@+id/txtNomeAluno"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="Desenvolvido por Guilherme Moraes da Silva" />
+        <TextView
+            android:id="@+id/txtTurma"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="Engenharia de Computação - IFSULDEMINAS" />
+
+        <TextView
+            android:id="@+id/txtSobreSistema"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="A finalidade deste trabalho é implementar em um aplicativo Android, com base em JAVA, um sistema de registro de chamados com 3 estados, 3 categorias de dados, com uma foto e data atribuídas a cada chamado. O sistema também deve ser capaz de exibir os dados por recyclerview e estar dotado de menu tipo drawer, e toolbar." />
+    </LinearLayout>
+
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav5"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        app:headerLayout="@layout/layout_cabecalho"
+        app:menu="@menu/menu_drawer" />
+
+</androidx.drawerlayout.widget.DrawerLayout>
